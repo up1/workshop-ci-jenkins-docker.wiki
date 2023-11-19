@@ -36,4 +36,7 @@ sudo ufw status
 ```
 $curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.1/install.sh | bash
 $source ~/.bashrc
+$nvm list-remote
+$nvm install v20.9.0
+$node -v
 ```
