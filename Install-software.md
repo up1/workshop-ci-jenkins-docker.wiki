@@ -65,6 +65,8 @@ Edit file `/etc/docker/daemon.json`
 }
 ```
 
+Try to restart docker
+
 
 References
 * https://computingforgeeks.com/install-harbor-image-registry-on-ubuntu/?expand_article=1
