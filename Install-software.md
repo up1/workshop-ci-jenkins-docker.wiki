@@ -45,5 +45,27 @@ $node -v
 * Image registry server
 
 ```
-
+sudo apt update && sudo apt -y full-upgrade
+sudo apt install apt-transport-https ca-certificates curl software-properties-common vim git
 ```
+
+Instrall Habor
+```
+curl -s https://api.github.com/repos/goharbor/harbor/releases/latest | grep browser_download_url | cut -d '"' -f 4 | grep '\.tgz$' | wget -i -
+tar zxvf harbor-offline-installer-v*.tgz
+cd harbor
+```
+
+Add registry server to Docker client
+
+Edit file `/etc/docker/daemon.json`
+```
+{
+    "insecure-registries" : ["server io/domain name", "0.0.0.0"]
+}
+```
+
+
+References
+* https://computingforgeeks.com/install-harbor-image-registry-on-ubuntu/?expand_article=1
+* https://computingforgeeks.com/install-docker-ce-on-linux-systems/
