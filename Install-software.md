@@ -30,3 +30,10 @@ sudo ufw allow OpenSSH
 sudo ufw enable
 sudo ufw status
 ```
+
+## 2. Install NodeJS
+
+```
+$curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.1/install.sh | bash
+$source ~/.bashrc
+```
