@@ -72,6 +72,12 @@ Login to harbor
 $docker login <url of server>
 ```
 
+Push image to server
+```
+$docker image tag somkiat/frontend:1.0 143.198.219.82/library/frontend:1.0
+$docker push 143.198.219.82/library/frontend:1.0
+```
+
 
 References
 * https://computingforgeeks.com/install-harbor-image-registry-on-ubuntu/?expand_article=1
