@@ -67,6 +67,11 @@ Edit file `/etc/docker/daemon.json`
 
 Try to restart docker
 
+Login to harbor
+```
+$docker login <url of server>
+```
+
 
 References
 * https://computingforgeeks.com/install-harbor-image-registry-on-ubuntu/?expand_article=1
