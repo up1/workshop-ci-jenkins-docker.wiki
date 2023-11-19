@@ -66,6 +66,9 @@ Edit file `/etc/docker/daemon.json`
 ```
 
 Try to restart docker
+```
+$sudo systemctl restart docker
+```
 
 Login to harbor
 ```
