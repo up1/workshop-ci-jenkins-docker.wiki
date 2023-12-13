@@ -4,7 +4,7 @@
 
 ## Working with Trivy
 ```
-$docker run --rm  aquasec/trivy -q image --abort-on-container-exit --severity CRITICAL --light node
+$docker run --rm  aquasec/trivy -q image --exit-code 1 --severity CRITICAL --light somkiat/backend:1.0
 ```
 
 ## Working with Docker Scout
