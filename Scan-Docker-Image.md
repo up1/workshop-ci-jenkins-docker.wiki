@@ -6,3 +6,10 @@
 ```
 $docker run --rm  aquasec/trivy -q image --abort-on-container-exit --severity CRITICAL --light node
 ```
+
+## Working with Docker Scout
+```
+$docker login
+
+$docker scout cves somkiat/frontend
+```
