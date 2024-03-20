@@ -31,6 +31,24 @@ sudo ufw enable
 sudo ufw status
 ```
 
+### Change port=80
+
+Edit
+```
+$systemctl edit jenkins
+
+[Service]
+Environment="JENKINS_PORT=80"
+AmbientCapabilities=CAP_NET_BIND_SERVICE
+```
+
+Restart service
+```
+sudo systemctl restart jenkins.service
+sudo systemctl status jenkins
+```
+
+
 ## 2. Install NodeJS
 
 ```
