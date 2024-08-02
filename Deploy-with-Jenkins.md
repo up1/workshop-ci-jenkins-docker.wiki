@@ -28,3 +28,14 @@ pipeline {
 }
 
 ```
+
+## Script to delete all jobs
+```
+import jenkins.model.Jenkins
+import hudson.model.Job
+
+for (job in Jenkins.instance.items) {
+  println job.name
+  job.delete()
+}
+```
