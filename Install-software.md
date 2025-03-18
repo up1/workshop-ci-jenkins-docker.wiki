@@ -59,7 +59,7 @@ $nvm install v20.9.0
 $node -v
 ```
 
-## 3. Install [Habor](https://goharbor.io/)
+## 3. Install [Harbor](https://goharbor.io/)
 * Image registry server
 
 ```
