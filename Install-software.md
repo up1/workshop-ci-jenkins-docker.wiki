@@ -116,7 +116,7 @@ $sysctl -w fs.file-max=131072
 $ulimit -n 131072
 $ulimit -u 8192
 
-$docker container run -d -p 9000:9000 community
+$docker container run -d -p 9000:9000 sonarqube:community
 ```
 
 ## Config with java project
