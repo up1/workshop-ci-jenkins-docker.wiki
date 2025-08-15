@@ -67,7 +67,7 @@ sudo apt update && sudo apt -y full-upgrade
 sudo apt install apt-transport-https ca-certificates curl software-properties-common vim git
 ```
 
-Instrall Habor
+Install Habor
 ```
 curl -s https://api.github.com/repos/goharbor/harbor/releases/latest | grep browser_download_url | cut -d '"' -f 4 | grep '\.tgz$' | wget -i -
 tar zxvf harbor-offline-installer-v*.tgz
@@ -79,7 +79,7 @@ Add registry server to Docker client
 Edit file `/etc/docker/daemon.json`
 ```
 {
-    "insecure-registries" : ["server io/domain name", "0.0.0.0"]
+    "insecure-registries" : ["server ip/domain name", "0.0.0.0"]
 }
 ```
 
