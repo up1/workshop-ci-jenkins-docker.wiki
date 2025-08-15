@@ -67,12 +67,20 @@ sudo apt update && sudo apt -y full-upgrade
 sudo apt install apt-transport-https ca-certificates curl software-properties-common vim git
 ```
 
-Install Habor
+Install Harbor
 ```
 curl -s https://api.github.com/repos/goharbor/harbor/releases/latest | grep browser_download_url | cut -d '"' -f 4 | grep '\.tgz$' | wget -i -
 tar zxvf harbor-offline-installer-v*.tgz
 cd harbor
+cp harbor.yml.tmpl harbor.yml
+
+snap install docker
+
+sudo ./install.sh
+
+docker ps
 ```
+
 
 Add registry server to Docker client
 
