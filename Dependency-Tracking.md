@@ -34,16 +34,10 @@ $cyclonedx-npm -o result.json
 
 ### 3.2 Send data to API
 ```
-$curl -X "POST" "http://152.42.205.85:8081/api/v1/bom" \
+$curl -X "POST" "http://146.190.110.248:8081/api/v1/bom" \
      -H 'Content-Type: multipart/form-data' \
-     -H "X-Api-Key: xxx" \
-     -F "autoCreate=false" \
+     -H "X-Api-Key: your-key" \
+     -F "autoCreate=true" \
      -F "projectName=demo" \
-     -F "bom=@bom.json"
+     -F "bom=@result.json"
 ```
-
-
-
-
-## Reference websites
-* https://devblogs.microsoft.com/engineering-at-microsoft/microsoft-open-sources-software-bill-of-materials-sbom-generation-tool/
